@@ -283,7 +283,7 @@ Published by Ramu Nalla - October 3, 2026
 <li><strong>Transformer encoder:</strong> a stack of Pre-Norm blocks, each with Multi-Head Self-Attention (MHSA) and an MLP with GELU.</li>
 <li><strong>Classification head:</strong> take the final <code>[CLS]</code> representation and map it to 100 class logits.</li>
 </ol>
-<pre><code>[Input Image: 3 x 32 x 32]
+<pre class="text"><code>[Input Image: 3 x 32 x 32]
       │
       ▼ (Conv2d Patchify)
 [Patches: 64 x D] ──&gt; + [CLS Token &amp; Positional Encodings (65 x D)]

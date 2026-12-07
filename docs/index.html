@@ -84,7 +84,8 @@ ul.task-list li input[type="checkbox"] {
 
     const options = {
       valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
-      
+      page: 30,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
       searchColumns: ["listing-date","listing-title","listing-author"],
     };
 
@@ -249,7 +250,17 @@ window.Quarto = {
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHV0ZXIlMjBWaXNpb24lMkNUcmFuc2Zvcm1lcnMlMkNQeVRvcmNoJTJDRGVlcCUyMExlYXJuaW5n" data-listing-date-sort="1790965800000" data-listing-file-modified-sort="1791032755833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2129" data-listing-title-sort="Vision Transformer From Scratch: Treating an Image Like a Sentence" data-listing-filename-sort="index.qmd">
+<tr data-index="0" data-categories="TXVsdGltb2RhbCUyQ1ZMTXMlMkNQeVRvcmNoJTJDTG9SQSUyQ0NvbXB1dGVyJTIwVmlzaW9u" data-listing-date-sort="1796581800000" data-listing-file-modified-sort="1796621746008" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3892" data-listing-title-sort="Mini-VLM From Scratch: Teaching a Small LLM to See, Then Trying to Break It" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-date">Dec 7, 2026</span>
+</td>
+<td>
+<a href="./posts/mini-vlm-from-scratch-project/index.html" class="title listing-title">Mini-VLM From Scratch: Teaching a Small LLM to See, Then Trying to Break It</a>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="Q29tcHV0ZXIlMjBWaXNpb24lMkNUcmFuc2Zvcm1lcnMlMkNQeVRvcmNoJTJDRGVlcCUyMExlYXJuaW5n" data-listing-date-sort="1790965800000" data-listing-file-modified-sort="1791039919045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2129" data-listing-title-sort="Vision Transformer From Scratch: Treating an Image Like a Sentence" data-listing-filename-sort="index.qmd">
 <td>
 <span class="listing-date">Oct 3, 2026</span>
 </td>
@@ -259,7 +270,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="1" data-categories="TExNcyUyQ1BFRlQlMkNNb0UlMkNQeVRvcmNoJTJDRmluZS10dW5pbmc=" data-listing-date-sort="1786991400000" data-listing-file-modified-sort="1787034145642" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2207" data-listing-title-sort="Orthogonal MoE Adapters: Fine-Tune Forever, Forget Nothing" data-listing-filename-sort="index.qmd">
+<tr data-index="2" data-categories="TExNcyUyQ1BFRlQlMkNNb0UlMkNQeVRvcmNoJTJDRmluZS10dW5pbmc=" data-listing-date-sort="1786991400000" data-listing-file-modified-sort="1787034145642" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2207" data-listing-title-sort="Orthogonal MoE Adapters: Fine-Tune Forever, Forget Nothing" data-listing-filename-sort="index.qmd">
 <td>
 <span class="listing-date">Aug 18, 2026</span>
 </td>
@@ -269,7 +280,7 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="2" data-categories="TExNcyUyQ1JBRyUyQ09OTlglMkNOTEklMkNGYXN0QVBJJTJDSGFsbHVjaW5hdGlvbiUyMERldGVjdGlvbg==" data-listing-date-sort="1785263400000" data-listing-file-modified-sort="1785403446791" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="17" data-listing-word-count-sort="3291" data-listing-title-sort="Beyond LLM-as-a-Judge: CPU-Native Hallucination Detection with NLI" data-listing-filename-sort="index.qmd">
+<tr data-index="3" data-categories="TExNcyUyQ1JBRyUyQ09OTlglMkNOTEklMkNGYXN0QVBJJTJDSGFsbHVjaW5hdGlvbiUyMERldGVjdGlvbg==" data-listing-date-sort="1785263400000" data-listing-file-modified-sort="1785403446791" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="17" data-listing-word-count-sort="3291" data-listing-title-sort="Beyond LLM-as-a-Judge: CPU-Native Hallucination Detection with NLI" data-listing-filename-sort="index.qmd">
 <td>
 <span class="listing-date">Jul 29, 2026</span>
 </td>
@@ -279,22 +290,12 @@ window.Quarto = {
 
 </tr>
 
-<tr data-index="3" data-categories="TExNcyUyQ0dyYXBoUkFHJTJDTmVvNGolMkNMYW5nR3JhcGglMkNBSSUyMEFnZW50cw==" data-listing-date-sort="1780338600000" data-listing-file-modified-sort="1780386393842" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1195" data-listing-title-sort="Architecting a Hybrid GraphRAG System" data-listing-filename-sort="index.qmd">
+<tr data-index="4" data-categories="TExNcyUyQ0dyYXBoUkFHJTJDTmVvNGolMkNMYW5nR3JhcGglMkNBSSUyMEFnZW50cw==" data-listing-date-sort="1780338600000" data-listing-file-modified-sort="1780386393842" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1195" data-listing-title-sort="Architecting a Hybrid GraphRAG System" data-listing-filename-sort="index.qmd">
 <td>
 <span class="listing-date">Jun 2, 2026</span>
 </td>
 <td>
 <a href="./posts/nexus_graphRAG_project/index.html" class="title listing-title">Architecting a Hybrid GraphRAG System</a>
-</td>
-
-</tr>
-
-<tr data-index="4" data-categories="TExNcyUyQ1JBRyUyQ0xhbmdHcmFwaCUyQ0FJJTIwQWdlbnRzJTJDT2JzZXJ2YWJpbGl0eQ==" data-listing-date-sort="1779474600000" data-listing-file-modified-sort="1780386463243" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1077" data-listing-title-sort="Curing RAG Hallucinations: A Self-Reflective Gateway" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">May 23, 2026</span>
-</td>
-<td>
-<a href="./posts/sentinelRAG_project/index.html" class="title listing-title">Curing RAG Hallucinations: A Self-Reflective Gateway</a>
 </td>
 
 </tr>
