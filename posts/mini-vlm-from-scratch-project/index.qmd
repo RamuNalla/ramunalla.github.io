@@ -2,7 +2,7 @@
 title: "Mini-VLM From Scratch: Teaching a Small LLM to See"
 description: "Building a LLaVA-style vision-language model on a single MacBook — a CLIP ViT, a one-layer projector and Qwen2.5-0.5B — reaching 57.4% on VQAv2, then running ablations and a failure analysis to find out what that number is really made of."
 categories: [Multimodal, VLMs, PyTorch, LoRA, Computer Vision]
-image: "hero-image.pngI"
+image: "hero-image.png"
 draft: false
 author: "Ramu Nalla"
 date: "2026-12-07"

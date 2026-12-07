@@ -1,3 +1,9 @@
+- title: "Mini-VLM From Scratch: Teaching a Small LLM to See"
+  date: "2026-12-07"
+  description: "Built a LLaVA-style vision-language model on a MacBook, linking a frozen CLIP ViT to Qwen2.5-0.5B through a one-layer projector and two-stage LoRA training. Scored 57.4% on VQAv2 vs 24.4% for the same LLM without the image. Ablations showed a linear projector was enough."
+  code: "[GitHub](https://github.com/RamuNalla/mini-vlm-from-scratch)"
+  stack: "PyTorch, CLIP, Qwen2.5, LoRA, PEFT, VQAv2, COCO, Pytest"
+
 - title: "Vision Transformer From Scratch"
   date: "2026-10-03"
   description: "Built a Vision Transformer in pure PyTorch, with patch embedding, multi-head self-attention and Pre-Norm encoder blocks all written by hand. Trained on CIFAR-100 from scratch to 30.4% validation accuracy in 5 epochs, with pytest shape tests for every layer."
